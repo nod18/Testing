@@ -1,0 +1,409 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nurina Orta Darmawati | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+        
+        @keyframes slideIn {
+            0% {
+                opacity: 0;
+                transform: translateY(2rem);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes messageFadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes typingBounce {
+            0%, 100% { transform: translateY(0); opacity: 0.5; }
+            50% { transform: translateY(-3px); opacity: 1; }
+        }
+
+        .chat-message-anim {
+            animation: messageFadeIn 0.3s ease-out forwards;
+        }
+
+        .typing-dot {
+            display: inline-block;
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background-color: currentColor;
+            margin: 0 1px;
+            animation: typingBounce 1s infinite;
+        }
+        .typing-dot:nth-child(2) { animation-delay: 0.2s; }
+        .typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+        /* Custom scrollbar for chat */
+        .chat-scroll::-webkit-scrollbar {
+            width: 4px;
+        }
+        .chat-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .chat-scroll::-webkit-scrollbar-thumb {
+            background-color: #d4d4d4;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen md:p-8 lg:p-12 overflow-x-hidden text-neutral-800 bg-neutral-100 pt-4 pr-4 pb-4 pl-4" style="font-family: 'Geist', sans-serif;">
+
+<!-- Background (image) added by Aura -->
+<div class="fixed top-0 w-full h-screen bg-cover bg-center -z-10" id="aura-image" style="background-image: url(&quot;https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/variants/e86ba745-4d6f-4694-9b7b-fb24093668f2/3840w.jpg&quot;);; mask-image: linear-gradient(to bottom, transparent, black 0%, black 80%, transparent); -webkit-mask-image: linear-gradient(to bottom, transparent, black 0%, black 80%, transparent)" data-alpha-mask="80"></div>
+
+    <!-- Top Navigation / Logo -->
+    <header class="max-w-3xl mx-auto mb-8" style="animation: slideIn 0.8s ease-out forwards; animation-iteration-count: 1; opacity: 0; animation-delay: 0.1s;">
+        <div class="uppercase text-xl font-semibold text-neutral-800 tracking-tighter" style="font-family: 'Playfair Display', serif">
+            N . O . D
+        </div>
+    </header>
+
+    <main class="max-w-3xl mx-auto flex flex-col gap-6">
+
+        <!-- Hero / Bio Card -->
+        <article class="md:p-10 overflow-hidden bg-white border-neutral-200 border rounded-xl pt-6 pr-6 pb-6 pl-6 relative shadow-sm" style="animation: slideIn 0.8s ease-out forwards; animation-iteration-count: 1; opacity: 0; animation-delay: 0.2s;">
+            <div class="bg-yellow-500 w-1 h-full absolute top-0 left-0"></div>
+            
+            <h1 class="text-2xl md:text-3xl font-semibold tracking-wide mb-2 text-neutral-900" style="font-family: 'Playfair Display', serif;">
+                Nurina Orta Darmawati
+            </h1>
+            
+            <div class="flex flex-col md:flex-row md:items-center gap-2 md:gap-6 text-xs text-neutral-500 mb-8 tracking-wide uppercase">
+                <div class="flex items-center gap-2">
+                    <iconify-icon icon="solar:map-point-linear" style="stroke-width: 1.5;" class="text-yellow-500 text-base"></iconify-icon>
+                    Ames, Iowa
+                </div>
+                <div class="flex items-center gap-2">
+                    <iconify-icon icon="solar:letter-linear" style="stroke-width: 1.5;" class="text-yellow-500 text-base"></iconify-icon>
+                    nod18@iastate.edu
+                </div>
+                <div class="flex items-center gap-2">
+                    <iconify-icon icon="solar:phone-linear" style="stroke-width: 1.5;" class="text-yellow-500 text-base"></iconify-icon>
+                    (515) 567-2682
+                </div>
+            </div>
+
+            <p class="leading-relaxed text-sm font-light text-neutral-600">
+                A dedicated design educator and researcher with a focus on visual communication, digital media, and social empowerment. Currently pursuing a PhD in Rhetoric and Professional Communication at Iowa State University, building upon over a decade of experience as a lecturer and laboratory head at Institut Teknologi Sepuluh Nopember (ITS), Indonesia. Passionate about leveraging UX design, ethnography, and gamification to create meaningful, culturally resonant solutions that address community needs and enhance digital learning experiences.
+            </p>
+        </article>
+
+        <!-- AI Chat Interface -->
+        <article class="p-4 md:p-8 rounded-xl border shadow-sm flex flex-col gap-4 bg-white border-neutral-200" style="animation: slideIn 0.8s ease-out forwards; animation-iteration-count: 1; opacity: 0; animation-delay: 0.3s;">
+            <div class="flex items-center gap-3 border-b pb-4 border-neutral-100">
+                <iconify-icon icon="solar:chat-round-dots-linear" style="stroke-width: 1.5;" class="text-yellow-500 text-xl"></iconify-icon>
+                <div class="flex flex-col">
+                    <h2 class="text-lg md:text-xl font-semibold tracking-tight text-neutral-900" style="font-family: 'Playfair Display', serif;">
+                        Ask About My Experience
+                    </h2>
+                    <span class="text-xs text-neutral-500 font-light">AI Assistant trained on Nurina's portfolio</span>
+                </div>
+            </div>
+
+            <!-- Chat Window -->
+            <div id="chat-window" class="chat-scroll flex flex-col gap-4 overflow-y-auto h-64 md:h-80 p-2 md:p-4 bg-neutral-50 rounded-lg border border-neutral-100">
+                <!-- Initial Bot Message -->
+                <div class="self-start bg-white border border-neutral-200 text-neutral-800 p-3 rounded-2xl rounded-tl-sm text-xs md:text-sm font-light max-w-[85%] shadow-sm chat-message-anim leading-relaxed">
+                    Hello! I'm an AI assistant trained on Nurina's background. Feel free to ask me about her education, research, work experience, or skills.
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="flex gap-2 items-end pt-2">
+                <textarea id="chat-input" rows="1" placeholder="e.g., What is her teaching philosophy?" class="flex-1 resize-none overflow-hidden rounded-xl border border-neutral-200 bg-white px-4 py-3 text-xs md:text-sm font-light text-neutral-800 focus:outline-none focus:border-neutral-300 focus:ring-1 focus:ring-neutral-300 min-h-[44px] max-h-[120px] shadow-sm transition-all placeholder:text-neutral-400" style="height: 44px;"></textarea>
+                
+                <button id="chat-send-btn" disabled="" class="p-3 rounded-xl bg-yellow-500 text-white disabled:opacity-40 disabled:bg-neutral-300 transition-colors flex items-center justify-center h-[44px] w-[44px] shrink-0 shadow-sm hover:bg-yellow-600">
+                    <iconify-icon icon="solar:plain-linear" style="stroke-width: 1.5;" class="text-lg"></iconify-icon>
+                </button>
+            </div>
+        </article>
+
+        <!-- Teaching Philosophy Card -->
+        <article class="p-6 md:p-10 rounded-xl border shadow-sm bg-white border-neutral-200" style="animation: slideIn 0.8s ease-out forwards; animation-iteration-count: 1; opacity: 0; animation-delay: 0.4s;">
+            <div class="flex items-center gap-3 mb-6">
+                <iconify-icon icon="solar:lightbulb-minimalistic-linear" style="stroke-width: 1.5;" class="text-yellow-500 text-xl"></iconify-icon>
+                <h2 class="text-xl md:text-2xl font-semibold tracking-wide text-neutral-900" style="font-family: 'Playfair Display', serif;">
+                    Teaching Philosophy
+                </h2>
+            </div>
+            
+            <p class="text-sm font-light leading-relaxed italic border-l pl-4 py-1 text-neutral-600 border-neutral-200">
+                "I believe education is a collaborative journey of discovery. My approach integrates rigorous design methodology with deep cultural empathy, transforming the classroom into an interactive laboratory for real-world problem-solving. By fostering a dialogue between theory and practice, I encourage students to become critical thinkers and socially responsible designers who create impactful, user-centered solutions."
+            </p>
+        </article>
+
+        <!-- Education Card -->
+        <article class="p-6 md:p-10 rounded-xl border shadow-sm flex flex-col gap-6 bg-white border-neutral-200" style="animation: slideIn 0.8s ease-out forwards; animation-iteration-count: 1; opacity: 0; animation-delay: 0.5s;">
+            <div class="flex items-center gap-3 border-b pb-4 border-neutral-100">
+                <iconify-icon icon="solar:diploma-linear" style="stroke-width: 1.5;" class="text-yellow-500 text-xl"></iconify-icon>
+                <h2 class="text-xl md:text-2xl font-semibold tracking-wide text-neutral-900" style="font-family: 'Playfair Display', serif;">
+                    Education
+                </h2>
+            </div>
+
+            <ul class="flex flex-col gap-6">
+                <li class="flex flex-col gap-1">
+                    <span class="text-xs text-yellow-500 font-medium tracking-wide uppercase">2024 - Present</span>
+                    <h3 class="text-base md:text-lg font-semibold tracking-wide text-neutral-800" style="font-family: 'Playfair Display', serif;">PhD Rhetoric and Professional Communication</h3>
+                    <span class="text-sm font-light text-neutral-600">Iowa State University (ISU), Ames, USA</span>
+                </li>
+                <li class="flex flex-col gap-1">
+                    <span class="text-xs text-yellow-500 font-medium tracking-wide uppercase">2011</span>
+                    <h3 class="text-base md:text-lg font-semibold tracking-wide text-neutral-800" style="font-family: 'Playfair Display', serif;">Masters of Design</h3>
+                    <span class="text-sm font-light text-neutral-600">Bandung Institute of Technology (ITB) Bandung, Indonesia</span>
+                    <span class="text-xs font-light text-neutral-500 mt-1">Thesis: Consumer Perception Toward Endorser and Product Image</span>
+                </li>
+                <li class="flex flex-col gap-1">
+                    <span class="text-xs text-yellow-500 font-medium tracking-wide uppercase">2008</span>
+                    <h3 class="text-base md:text-lg font-semibold tracking-wide text-neutral-800" style="font-family: 'Playfair Display', serif;">Bachelor of Engineering, Visual Communication Design</h3>
+                    <span class="text-sm font-light text-neutral-600">Sepuluh Nopember Institute of Technology, Surabaya, Indonesia</span>
+                    <span class="text-xs font-light text-neutral-500 mt-1">Final Project: Early Detection for Breast Cancer Campaign Design</span>
+                </li>
+            </ul>
+        </article>
+
+        <!-- Work Experience Card -->
+        <article class="p-6 md:p-10 rounded-xl border shadow-sm flex flex-col gap-6 bg-white border-neutral-200" style="animation: slideIn 0.8s ease-out forwards; animation-iteration-count: 1; opacity: 0; animation-delay: 0.6s;">
+            <div class="flex items-center gap-3 border-b pb-4 border-neutral-100">
+                <iconify-icon icon="solar:case-minimalistic-linear" style="stroke-width: 1.5;" class="text-yellow-500 text-xl"></iconify-icon>
+                <h2 class="text-xl md:text-2xl font-semibold tracking-wide text-neutral-900" style="font-family: 'Playfair Display', serif;">
+                    Work Experience
+                </h2>
+            </div>
+
+            <div class="flex flex-col gap-1 mb-2">
+                <h3 class="text-base md:text-lg font-semibold tracking-wide text-neutral-800" style="font-family: 'Playfair Display', serif;">Institut Teknologi Sepuluh Nopember (ITS)</h3>
+                <span class="text-xs font-light text-neutral-500 tracking-wide uppercase">Surabaya, Indonesia</span>
+            </div>
+
+            <ul class="flex flex-col gap-6">
+                <li class="flex flex-col gap-2">
+                    <div class="flex justify-between items-baseline gap-4">
+                        <h4 class="text-sm md:text-base font-medium text-neutral-800">Lecturer, Visual Communication Design Department</h4>
+                        <span class="text-xs text-yellow-500 font-medium whitespace-nowrap">2012 - 2024</span>
+                    </div>
+                    <ul class="text-xs md:text-sm font-light flex flex-col gap-2 list-disc ml-4 text-neutral-600">
+                        <li>Undertook teaching of 5 undergraduate courses of 50+ students with outstanding evaluations: Interface Design, Creativity Studies, Design Methodology, Identity &amp; Branding Design, Creative Copywriting.</li>
+                        <li>Served as Head of Digital and Creative Media Laboratory (2021-2024).</li>
+                    </ul>
+                </li>
+                <li class="flex flex-col gap-2">
+                    <div class="flex justify-between items-baseline gap-4">
+                        <h4 class="text-sm md:text-base font-medium text-neutral-800">Instructor in University International Workshops</h4>
+                        <span class="text-xs text-yellow-500 font-medium whitespace-nowrap">2015 - 2023</span>
+                    </div>
+                    <p class="text-xs md:text-sm font-light text-neutral-600">Taught specialized short courses in UX and Ethnography.</p>
+                </li>
+            </ul>
+        </article>
+
+        <!-- Research Experience Card -->
+        <article class="p-6 md:p-10 rounded-xl border shadow-sm flex flex-col gap-6 bg-white border-neutral-200" style="animation: slideIn 0.8s ease-out forwards; animation-iteration-count: 1; opacity: 0; animation-delay: 0.7s;">
+            <div class="flex items-center gap-3 border-b pb-4 border-neutral-100">
+                <iconify-icon icon="solar:test-tube-minimalistic-linear" style="stroke-width: 1.5;" class="text-yellow-500 text-xl"></iconify-icon>
+                <h2 class="text-xl md:text-2xl font-semibold tracking-wide text-neutral-900" style="font-family: 'Playfair Display', serif;">
+                    Research Experience
+                </h2>
+            </div>
+
+            <span class="text-xs font-medium tracking-wide uppercase text-neutral-800">Principal Investigator</span>
+            
+            <ul class="flex flex-col gap-4">
+                <li class="flex gap-4">
+                    <span class="text-xs text-yellow-500 font-medium w-12 shrink-0">2023</span>
+                    <p class="text-xs md:text-sm font-light leading-relaxed text-neutral-600">Creating an Engaging Javanese Language Learning Experience: A Mobile App for Elementary Schools in Yogyakarta.</p>
+                </li>
+                <li class="flex gap-4">
+                    <span class="text-xs text-yellow-500 font-medium w-12 shrink-0">2022</span>
+                    <p class="text-xs md:text-sm font-light leading-relaxed text-neutral-600">Mental health animation series for pre-school student ‘I Love My Self’.</p>
+                </li>
+                <li class="flex gap-4">
+                    <span class="text-xs text-yellow-500 font-medium w-12 shrink-0">2021</span>
+                    <p class="text-xs md:text-sm font-light leading-relaxed text-neutral-600">Developing the Small Medium Enterprises, The Gentongan Batik Industry in Paseseh Village, Madura Through Digital Branding Strategy.</p>
+                </li>
+            </ul>
+        </article>
+
+        <!-- Awards Card -->
+        <article class="p-6 md:p-10 rounded-xl border shadow-sm flex flex-col gap-6 bg-white border-neutral-200" style="animation: slideIn 0.8s ease-out forwards; animation-iteration-count: 1; opacity: 0; animation-delay: 0.8s;">
+            <div class="flex items-center gap-3 border-b pb-4 border-neutral-100">
+                <iconify-icon icon="solar:cup-star-linear" style="stroke-width: 1.5;" class="text-yellow-500 text-xl"></iconify-icon>
+                <h2 class="text-xl md:text-2xl font-semibold tracking-wide text-neutral-900" style="font-family: 'Playfair Display', serif;">
+                    Awards &amp; Grants
+                </h2>
+            </div>
+
+            <ul class="flex flex-col gap-6">
+                <li class="flex flex-col gap-1">
+                    <span class="text-xs text-yellow-500 font-medium tracking-wide uppercase">2024</span>
+                    <h3 class="text-sm md:text-base font-medium text-neutral-800">Fulbright Doctoral Scholarship</h3>
+                    <span class="text-xs font-light text-neutral-600">Iowa State University, United States</span>
+                </li>
+                <li class="flex flex-col gap-1">
+                    <span class="text-xs text-yellow-500 font-medium tracking-wide uppercase">2022</span>
+                    <h3 class="text-sm md:text-base font-medium text-neutral-800">KedaiReka Matching Fund Grant (60,000 USD)</h3>
+                    <span class="text-xs font-light text-neutral-600">The Ministry of Education and Culture Funding. Head of Researcher in The Mental Health Animation Series for Pre-school Student Project.</span>
+                </li>
+                <li class="flex flex-col gap-1">
+                    <span class="text-xs text-yellow-500 font-medium tracking-wide uppercase">2019</span>
+                    <h3 class="text-sm md:text-base font-medium text-neutral-800">Erasmus+ Mobility Teaching</h3>
+                    <span class="text-xs font-light text-neutral-600">Faculty of Fine Arts, Anadolu University, Turkey. Teaching Subject: Design Thinking as approach for creative problem solving.</span>
+                </li>
+            </ul>
+        </article>
+
+        <!-- Publications Card -->
+        <article class="p-6 md:p-10 rounded-xl border shadow-sm flex flex-col gap-6 bg-white border-neutral-200" style="animation: slideIn 0.8s ease-out forwards; animation-iteration-count: 1; opacity: 0; animation-delay: 0.9s;">
+            <div class="flex items-center gap-3 border-b pb-4 border-neutral-100">
+                <iconify-icon icon="solar:document-text-linear" style="stroke-width: 1.5;" class="text-yellow-500 text-xl"></iconify-icon>
+                <h2 class="text-xl md:text-2xl font-semibold tracking-wide text-neutral-900" style="font-family: 'Playfair Display', serif;">
+                    Publications &amp; Conferences
+                </h2>
+            </div>
+
+            <ul class="flex flex-col gap-4">
+                <li class="flex flex-col md:flex-row gap-2 md:gap-4">
+                    <span class="text-xs text-yellow-500 font-medium shrink-0 pt-0.5">2022</span>
+                    <p class="text-xs md:text-sm font-light leading-relaxed text-neutral-600">
+                        <strong class="font-medium text-neutral-800">Design Exploration for The Development of Banana Weevil Chips Brand Identity as Small and Medium Enterprises Branding Strategy.</strong> IDEA Journal of Design, Vol. 21, No.1.
+                    </p>
+                </li>
+                <li class="flex flex-col md:flex-row gap-2 md:gap-4 border-t pt-4 border-neutral-50">
+                    <span class="text-xs text-yellow-500 font-medium shrink-0 pt-0.5">2022</span>
+                    <p class="text-xs md:text-sm font-light leading-relaxed text-neutral-600">
+                        <strong class="font-medium text-neutral-800">Gamification Approach to Counteract Hoaxes Against Covid-19 Vaccination Information on Social Media within the Family Scope.</strong> SEWAGATI Journal, 6(1).
+                    </p>
+                </li>
+                <li class="flex flex-col md:flex-row gap-2 md:gap-4 border-t pt-4 border-neutral-50">
+                    <span class="text-xs text-yellow-500 font-medium shrink-0 pt-0.5">2021</span>
+                    <p class="text-xs md:text-sm font-light leading-relaxed text-neutral-600">
+                        <strong class="font-medium text-neutral-800">Global pandemic-themed Game Board Prototype as a health education effort using augmented reality simulations.</strong> KARTALA Journal, Vol 1.
+                    </p>
+                </li>
+            </ul>
+        </article>
+        
+    </main>
+
+    <!-- Chat Bot Logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const chatWindow = document.getElementById('chat-window');
+            const chatInput = document.getElementById('chat-input');
+            const chatSendBtn = document.getElementById('chat-send-btn');
+
+            // Knowledge base strictly tied to the portfolio content
+            const knowledgeBase = {
+                overview: "I am a design educator and researcher focusing on visual communication, digital media, and social empowerment. Currently, I am pursuing a PhD at Iowa State University and have over a decade of experience as a lecturer at ITS Indonesia.",
+                education: "I am currently pursuing a PhD in Rhetoric and Professional Communication at Iowa State University (2024-Present). Previously, I earned a Master's of Design from ITB (2011) and a Bachelor's in Visual Communication Design from ITS (2008) in Indonesia.",
+                work: "I served as a Lecturer in the Visual Communication Design Department at Institut Teknologi Sepuluh Nopember (ITS) in Indonesia from 2012 to 2024. During my time there, I was also the Head of the Digital and Creative Media Laboratory (2021-2024) and an instructor for international UX and Ethnography workshops.",
+                projects: "As a Principal Investigator, my recent projects include:\n• A Javanese Language Learning App (2023)\n• A mental health animation series titled 'I Love My Self' (2022)\n• A digital branding strategy for the Gentongan Batik SME Industry (2021)",
+                skills: "My expertise centers around visual communication, digital media, UX design, ethnography, and gamification. I apply these methodologies to create culturally resonant and user-centered solutions.",
+                philosophy: "I view education as a collaborative journey. My teaching integrates rigorous design methodology with deep cultural empathy, aiming to transform the classroom into an interactive laboratory for real-world problem-solving.",
+                awards: "My recent awards include the 2024 Fulbright Doctoral Scholarship, a $60,000 KedaiReka Matching Fund Grant in 2022 for mental health animation, and an Erasmus+ Mobility Teaching grant in 2019 to teach in Turkey.",
+                contact: "You can reach me via email at nod18@iastate.edu or by phone at (515) 567-2682. I am currently based in Ames, Iowa."
+            };
+
+            function getBotResponse(input) {
+                const query = input.toLowerCase();
+                
+                if (query.match(/education|study|degree|university|phd|masters|bachelors|graduat/)) return knowledgeBase.education;
+                if (query.match(/work|experience|job|career|lecturer|teach|laboratory/)) return knowledgeBase.work;
+                if (query.match(/project|research|investigator|app|animation|batik/)) return knowledgeBase.projects;
+                if (query.match(/skill|expertise|tools|design|ux|gamification/)) return knowledgeBase.skills;
+                if (query.match(/philosoph|believe|approach/)) return knowledgeBase.philosophy;
+                if (query.match(/award|grant|scholarship|fulbright|funding/)) return knowledgeBase.awards;
+                if (query.match(/contact|email|phone|reach|location|where/)) return knowledgeBase.contact;
+                if (query.match(/who|about|background|overview|summary/)) return knowledgeBase.overview;
+                if (query.match(/hi|hello|hey|greetings/)) return "Hello! How can I help you learn more about Nurina's background today?";
+
+                return "I don't see that information listed here, but feel free to contact me directly at nod18@iastate.edu.";
+            }
+
+            function formatMessage(text) {
+                // Convert simple bullet points to HTML
+                return text.replace(/\n• /g, '<br>&bull; ').replace(/\n/g, '<br>');
+            }
+
+            function scrollToBottom() {
+                chatWindow.scrollTo({ top: chatWindow.scrollHeight, behavior: 'smooth' });
+            }
+
+            function addMessage(text, isUser = false) {
+                const msgDiv = document.createElement('div');
+                msgDiv.className = `chat-message-anim text-xs md:text-sm font-light max-w-[85%] p-3 shadow-sm leading-relaxed ${
+                    isUser 
+                    ? 'self-end bg-neutral-800 text-white rounded-2xl rounded-tr-sm' 
+                    : 'self-start bg-white border border-neutral-200 text-neutral-800 rounded-2xl rounded-tl-sm'
+                }`;
+                msgDiv.innerHTML = formatMessage(text);
+                chatWindow.appendChild(msgDiv);
+                scrollToBottom();
+            }
+
+            function showTypingIndicator() {
+                const typingDiv = document.createElement('div');
+                typingDiv.id = 'typing-indicator';
+                typingDiv.className = 'chat-message-anim self-start bg-white border border-neutral-200 p-3 rounded-2xl rounded-tl-sm max-w-[85%] shadow-sm flex items-center h-[44px]';
+                typingDiv.innerHTML = '<span class="typing-dot"></span><span class="typing-dot"></span><span class="typing-dot"></span>';
+                chatWindow.appendChild(typingDiv);
+                scrollToBottom();
+            }
+
+            function hideTypingIndicator() {
+                const typingDiv = document.getElementById('typing-indicator');
+                if (typingDiv) {
+                    typingDiv.remove();
+                }
+            }
+
+            function handleSend() {
+                const text = chatInput.value.trim();
+                if (!text) return;
+
+                // Reset input
+                chatInput.value = '';
+                chatInput.style.height = '44px';
+                chatSendBtn.disabled = true;
+
+                // Add User Message
+                addMessage(text, true);
+
+                // Simulate AI Thinking
+                showTypingIndicator();
+                setTimeout(() => {
+                    hideTypingIndicator();
+                    const response = getBotResponse(text);
+                    addMessage(response, false);
+                }, 800 + Math.random() * 600); // Random delay between 800ms and 1400ms
+            }
+
+            // Event Listeners
+            chatInput.addEventListener('input', function() {
+                this.style.height = '44px'; // Reset
+                this.style.height = Math.min(this.scrollHeight, 120) + 'px'; // Auto-expand up to 120px
+                chatSendBtn.disabled = this.value.trim() === '';
+            });
+
+            chatInput.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter' && !e.shiftKey) {
+                    e.preventDefault();
+                    handleSend();
+                }
+            });
+
+            chatSendBtn.addEventListener('click', handleSend);
+        });
+    </script>
+</body></html>
